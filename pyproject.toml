@@ -33,8 +33,22 @@ dependencies = [
 material-modern = "material_modern.templates"
 
 [project.entry-points."mkdocs.plugins"]
+# Our plugins
 "material-modern/search" = "material_modern.plugins.search.plugin:SearchPlugin"
 "material-modern/tags" = "material_modern.plugins.tags.plugin:TagsPlugin"
+
+# Aliases to mkdocs-material plugins (for drop-in compatibility)
+"blog" = "material.plugins.blog.plugin:BlogPlugin"
+"group" = "material.plugins.group.plugin:GroupPlugin"
+"info" = "material.plugins.info.plugin:InfoPlugin"
+"meta" = "material.plugins.meta.plugin:MetaPlugin"
+"offline" = "material.plugins.offline.plugin:OfflinePlugin"
+"optimize" = "material.plugins.optimize.plugin:OptimizePlugin"
+"privacy" = "material.plugins.privacy.plugin:PrivacyPlugin"
+"projects" = "material.plugins.projects.plugin:ProjectsPlugin"
+"social" = "material.plugins.social.plugin:SocialPlugin"
+"tags" = "material.plugins.tags.plugin:TagsPlugin"
+"typeset" = "material.plugins.typeset.plugin:TypesetPlugin"
 
 [tool.hatch.build.targets.wheel]
 include = ["/material_modern"]
