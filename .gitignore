@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Node
+node_modules/
+
+# Build artifacts (keep compiled assets in repo for pip install)
+# material_modern/templates/assets/
+
+# IDE
+.vscode/
+.idea/
+
+# Examples
+examples/site/
+exmaples/
+.venv/
+.DS_Store
