@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling", "hatch-requirements-txt"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mkdocs-material-modern"
+version = "1.0.0"
+description = "Modern theme for MkDocs - a port of the Zensical Modern theme"
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Web Environment",
+    "Framework :: MkDocs",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: JavaScript",
+    "Programming Language :: Python",
+    "Topic :: Documentation",
+]
+dependencies = [
+    "mkdocs>=1.6",
+    "jinja2>=3.0",
+    "markdown>=3.2",
+    "pygments>=2.16",
+    "pymdown-extensions>=10.2",
+    "regex>=2022.4",
+    "requests>=2.26",
+]
+
+[project.entry-points."mkdocs.themes"]
+material-modern = "material_modern.templates"
+
+[project.entry-points."mkdocs.plugins"]
+"material-modern/search" = "material_modern.plugins.search.plugin:SearchPlugin"
+"material-modern/tags" = "material_modern.plugins.tags.plugin:TagsPlugin"
+
+[tool.hatch.build.targets.wheel]
+include = ["/material_modern"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/material_modern", "/package.json"]

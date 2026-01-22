@@ -1,0 +1,26 @@
+# Theme configuration for mkdocs-material-modern
+name: material-modern
+
+# Language for theme localization
+language: en
+
+# Text direction (can be ltr or rtl), default: ltr
+direction:
+
+# Feature flags
+features: []
+
+# Fonts
+font:
+  text: Roboto
+  code: Roboto Mono
+
+# Icon configuration
+icon:
+
+# Favicon
+favicon: assets/images/favicon.png
+
+# Static pages
+static_templates:
+  - 404.html
